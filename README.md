@@ -100,4 +100,4 @@ docker compose run --rm -e K6_TARGET=http://host.docker.internal:8080 -e K6_AUTH
 
 ## License
 
-MIT (or update as needed).
+MIT
